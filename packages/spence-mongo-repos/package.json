@@ -13,7 +13,7 @@
     "access": "public"
   },
   "engines": {
-    "node": ">=24.23.0"
+    "node": ">=26.15.0"
   },
   "dependencies": {
     "@spencejs/spence-events": "workspace:^",
@@ -25,7 +25,7 @@
     "@spencejs/spence-config": "workspace:^",
     "@types/http-errors": "^2.0.5",
     "@types/lodash": "~4.17.28",
-    "@types/node": "~25.9.12",
+    "@types/node": "~26.6.12",
     "await-sleep": "~0.0.1",
     "eslint": "10.16.0",
     "eslint-config-prettier": "~10.1.9",
