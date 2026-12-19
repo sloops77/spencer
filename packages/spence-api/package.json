@@ -30,7 +30,7 @@
     "@spencejs/spence-mongo-repos": "workspace:^",
     "@spencejs/spence-pg-repos": "workspace:^",
     "@types/lodash": "~4.17.28",
-    "@types/node": "~25.9.12",
+    "@types/node": "~25.9.13",
     "await-sleep": "~0.0.1",
     "eslint": "10.16.0",
     "eslint-config-prettier": "~10.1.9",
