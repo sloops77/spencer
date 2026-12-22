@@ -40,7 +40,7 @@
     "typescript": "~6.0.3"
   },
   "peerDependencies": {
-    "mongodb": "^6.0.0 || ^7.0.0"
+    "mongodb": "^6.0.0 || ^7.0.0 || ^8.0.0"
   },
   "scripts": {
     "lint": "eslint src test --fix",
